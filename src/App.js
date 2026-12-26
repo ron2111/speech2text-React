@@ -7,7 +7,6 @@ import React, { useState } from "react";
 // import { Container, Segment } from "semantic-ui-react";
 import "./App.css";
 import { useSpeechSynthesis } from "react-speech-kit";
-import { isDisabled } from "@testing-library/user-event/dist/utils";
 
 const App = () => {
   const [textToCopy, setTextToCopy] = useState();
